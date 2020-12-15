@@ -1,5 +1,5 @@
 This is a quick reference to what the objects in the top bar and search area are:
-* The static render mesh is used to identify parts of the viewable scene that cannot change.
+* Static render mesh is used to identify parts of the viewable scene that cannot change.
 * Special objects are rendered objects that can be moved. These are often used as a base to attach other objects to (eg. A PushBlock might attach itself to a special object to keep track of the block's position)
 * Splines are lines in space used for a variety of tasks. Some examples are for camera paths, vehicle paths in levels like Podrace, and to define
 areas for doors. 
