@@ -11,6 +11,6 @@ slipperiness, killplanes, etc. A collision mesh that moves is attached to a spec
 * **Doors** represent transitions between and within levels. Each door has a door area that defines where the entry is, and a spline coming out that defines where the players are dropped off. If a door has a different map as its target, an identically named door should exist in the other map to indicate where the player ends up after changing maps.
 * **AI locators** are points in space that the AI can use in scripts as targets.
 * **Creature spawns** are locations where creatures (enemies, friends, vehicles, etc) spawn when the level loads
-* **Portals **are used to define zones for rendering culling
+* **Portals** are used to define zones for rendering culling
 
 If you want more detail or to find where these objects are stored, please consult the documentation at (NOT DONE YET)
