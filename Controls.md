@@ -11,4 +11,4 @@ The controls are as follows:
 * H to toggle shadows
 * L to open the load menu
 * R to reset the view to the origin
-* + and - to change speed
+* \+ and - to change speed
