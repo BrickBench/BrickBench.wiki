@@ -6,9 +6,9 @@ areas for doors.
 * **Collision mesh** refers to the mesh used for 3D collision. Each section is known as a **terrain group**, and can have special properties attached like
 slipperiness, killplanes, etc. A collision mesh that moves is attached to a special object, and is known as a **terrain platform**.
 * **Collision walls** are areas that represent an infinite vertical wall used for collision. These are always static.
-* **Gizmos **are a broad category of objects that have some interactive behavior. Some examples are pickup coins/minikits, droid panels, and pushable blocks
-* **Triggers **are boxes in space that can be used by scripts to define custom behavior, such as spawning enemies when the player enters an area.
-* **Doors **represent transitions between and within levels. Each door has a door area that defines where the entry is, and a spline coming out that defines where the players are dropped off. If a door has a different map as its target, an identically named door should exist in the other map to indicate where the player ends up after changing maps.
+* **Gizmos** are a broad category of objects that have some interactive behavior. Some examples are pickup coins, panels, and pushable blocks
+* **Triggers** are boxes in space that can be used by scripts to define custom behavior, such as spawning enemies when the player enters an area.
+* **Doors** represent transitions between and within levels. Each door has a door area that defines where the entry is, and a spline coming out that defines where the players are dropped off. If a door has a different map as its target, an identically named door should exist in the other map to indicate where the player ends up after changing maps.
 * **AI locators** are points in space that the AI can use in scripts as targets.
 * **Creature spawns** are locations where creatures (enemies, friends, vehicles, etc) spawn when the level loads
 * **Portals **are used to define zones for rendering culling
