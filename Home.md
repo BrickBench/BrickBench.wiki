@@ -1,6 +1,6 @@
 Welcome to the BrickBench wiki!
 
-## Instructions ##
+## Introduction ##
 There are two options for loading. 
 * Load a specific file by selecting the file in the file explorer popup or dragging it into the window.
 * Load all relevant map files for a map by selecting the file directory in the file explorer popup, or dragging a directory into the window.
@@ -12,5 +12,4 @@ be viewed on the left.
 
 You can adjust various settings such as sensitivity and your default home directory in the "Settings" menu under File.
 
-To report bugs, add an issue to this repository in the top of the window.
 
