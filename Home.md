@@ -1,5 +1,8 @@
 Welcome to the BrickBench wiki!
 
+# Navigation #
+To access pages in this wiki, you can view the sidebar on the right.
+
 ## Introduction ##
 There are two options for loading. 
 * Load a specific file by selecting the file in the file explorer popup or dragging it into the window.
