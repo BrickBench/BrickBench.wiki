@@ -1,7 +1,7 @@
 The controls are as follows:
 
 * WASD to move
-* Scroll wheel to change movement speed
+
 * Mouse to rotate the camera
 * Enter to toggle locking the mouse cursor for camera movement
 * Hold down left mouse to temporarily control the camera
@@ -11,4 +11,5 @@ The controls are as follows:
 * H to toggle shadows
 * L to open the load menu
 * R to reset the view to the origin
-* \+ and - to change movement speed
+* V to open a movement speed prompt
+* \+ and - or scrollwheel to change movement speed
