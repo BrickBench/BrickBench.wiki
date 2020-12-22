@@ -1,9 +1,9 @@
 Welcome to the BrickBench wiki!
 
-# Navigation #
+## Navigation ##
 To access pages in this wiki, you can view the sidebar on the right.
 
-## Introduction ##
+# Introduction #
 BrickBench is a tool for loading map files for the early games using the GSC file format (Lego Star Wars: The Complete Saga, Lego Indiana Jones, and Lego Batman). The focus is on TCS, but LIJ and Batman have increasing compatibility as well.
 
 There are two options for loading. 
