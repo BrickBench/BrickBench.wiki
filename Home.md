@@ -15,6 +15,7 @@ directory option, they should be included in a subdirectory called AI in the map
 Once a map is loaded, information about the various subcomponents of the map such as triggers, locators for scripts, and splines can
 be viewed on the left.
 
+To view more details about a specific setting, hover over it and a tooltip will appear.
 You can adjust various settings such as sensitivity and your default home directory in the "Settings" menu under File.
 
 
