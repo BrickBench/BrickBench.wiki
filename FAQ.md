@@ -1,6 +1,6 @@
 ### When is editing coming? ### 
 
-Editing is going to be a goal for the future, but we are focusing on improving the accuracy first before doing editing.
+Editing is going to be a goal for the future, but we are focusing on improving accuracy first before doing editing.
 
 ### How can I contribute? ### 
 
