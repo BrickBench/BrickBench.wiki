@@ -17,5 +17,5 @@ be viewed on the left.
 
 
 You can adjust various settings such as sensitivity and your default home directory in the "Settings" menu under File.
-To view more details about a specific setting, hover over it and a tooltip will appear.
+To view more details about a specific setting or menu bar item, hover over it and a tooltip will appear.
 
